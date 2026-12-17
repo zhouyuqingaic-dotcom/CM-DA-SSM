@@ -57,3 +57,11 @@ env/
 # ===========================
 .DS_Store
 Thumbs.db
+
+# ===========================
+# 10. Local agent specs, ledgers, skills & logs
+# ===========================
+GEMINI.md
+RECORD.md
+skills/
+logs/
